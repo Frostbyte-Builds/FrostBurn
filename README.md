@@ -16,7 +16,7 @@ hungry when the card fills up, sleepy when nothing's running.
 
 **Six styles**, picked in settings. The warden is the default:
 
-![The six pet styles: warden, gate, classic, flame, pixel and bat](pet/pet-styles.png)
+![The six pet styles: warden, gate, classic, flame, pixel and bat](pet/pet-styles-warden.png)
 
 **The warden and the gate** freeze over while things are calm and catch fire
 as new devices pour in. Hold the pet for a quick ice-to-fire demo:
@@ -25,7 +25,7 @@ as new devices pour in. Hold the pet for a quick ice-to-fire demo:
 
 **Nine moods**:
 
-![The nine moods: offline, sleepy, recovering, sick, hungry, lost, bored, happy and excited](pet/pet-moods.png)
+![The nine moods: offline, sleepy, recovering, sick, hungry, lost, bored, happy and excited](pet/warden-moods.png)
 
 ## Firmware
 
