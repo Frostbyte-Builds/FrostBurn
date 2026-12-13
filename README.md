@@ -14,16 +14,16 @@ The pet levels up on every new device the gate finds, and its mood follows
 the rig: excited when the airwaves are busy, sick when a node goes down,
 hungry when the card fills up, sleepy when nothing's running.
 
-**Six styles**, picked in settings:
+**Six styles**, picked in settings. The warden is the default:
 
-![The six pet styles: classic, flame, pixel, bat, warden and gate](pet/pet-styles.png)
+![The six pet styles: warden, gate, classic, flame, pixel and bat](pet/pet-styles.png)
 
 **The warden and the gate** freeze over while things are calm and catch fire
 as new devices pour in. Hold the pet for a quick ice-to-fire demo:
 
 ![The warden going from ice to fire and back](pet/warden-ice-to-fire.gif)
 
-**Nine moods**, shown here in the classic style:
+**Nine moods**:
 
 ![The nine moods: offline, sleepy, recovering, sick, hungry, lost, bored, happy and excited](pet/pet-moods.png)
 
