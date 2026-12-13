@@ -37,3 +37,19 @@ details and node updates need 0.8.4 or later.
 The gate as a portal between pillars of ice and fire, on a stone stand. The
 OpenSCAD source, STL files, print notes and assembly steps are in
 [`case/`](case/README.md). Print the fit test first.
+
+## License
+
+The FrostBurn firmware and case design are © Frostbyte-Builds, licensed under
+[Creative Commons Attribution 4.0](LICENSE) (CC BY 4.0). You can share, print,
+remix and build on them, even commercially, as long as you credit the
+original. For example:
+
+> Based on FrostBurn by Frostbyte-Builds
+> (https://github.com/Frostbyte-Builds/FrostBurn), CC BY 4.0
+
+Put that where people will see it: your README, project page or listing.
+Say if you changed anything.
+
+The firmware includes open-source libraries under their own licenses; see
+[`firmware/THIRD-PARTY.md`](firmware/THIRD-PARTY.md).
