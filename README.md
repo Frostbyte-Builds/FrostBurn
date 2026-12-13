@@ -34,6 +34,10 @@ details and node updates need 0.8.4 or later.
 
 ## Case
 
+[![FrostBurn case turntable: the boot animation, then the case turning and lifting out of its stand](case/render/frostburn-turntable.gif)](case/render/frostburn-turntable.mp4)
+
+*Click for the full-quality video.*
+
 The gate as a portal between pillars of ice and fire, on a stone stand. The
 OpenSCAD source, STL files, print notes and assembly steps are in
 [`case/`](case/README.md). Print the fit test first.
