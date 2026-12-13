@@ -6,6 +6,27 @@ Display" (ESP32-2432S028R). An unofficial companion for the HellzGate by Hellz.
 
 ![FrostBurn case](case/render/assembly-front.png)
 
+## The pet
+
+![The pet screen during a run](pet/pet-screen.png)
+
+The pet levels up on every new device the gate finds, and its mood follows
+the rig: excited when the airwaves are busy, sick when a node goes down,
+hungry when the card fills up, sleepy when nothing's running.
+
+**Six styles**, picked in settings:
+
+![The six pet styles: classic, flame, pixel, bat, warden and gate](pet/pet-styles.png)
+
+**The warden and the gate** freeze over while things are calm and catch fire
+as new devices pour in. Hold the pet for a quick ice-to-fire demo:
+
+![The warden going from ice to fire and back](pet/warden-ice-to-fire.gif)
+
+**Nine moods**, shown here in the classic style:
+
+![The nine moods: offline, sleepy, recovering, sick, hungry, lost, bored, happy and excited](pet/pet-moods.png)
+
 ## Firmware
 
 In [`firmware/`](firmware) (and the [latest release](../../releases/latest)),
