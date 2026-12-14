@@ -27,6 +27,75 @@ as new devices pour in. Hold the pet for a quick ice-to-fire demo:
 
 ![The nine moods: offline, sleepy, recovering, sick, hungry, lost, bored, happy and excited](pet/warden-moods.png)
 
+**It reacts to the drive**: a "!" for the first find after a dry spell, a
+double take at a burst, a flinch when a node drops and relief when it's back.
+It streaks along on the highway, fidgets at red lights and dozes when you
+park. It remembers its records (best run, fastest finds, longest run) and
+chats a little, with no line twice in a row.
+
+**It has a life of its own** when the gate is off: awake by day, asleep at
+night, dreaming of past drives in a thought bubble. The warden fills the time
+with hobbies, from ice fishing for signals to building a snowman, skating,
+stargazing and a campfire. Each can end a few ways, with rare moments like a
+golden fish or a wish on a shooting star, and its favourite comes up more.
+Tap it mid-hobby and it drops what it's doing to look at you.
+
+![The warden's hobbies](pet/warden-hobbies.gif)
+
+**The warden grows** as it levels up: runes, a staff band, horns, a longer
+antenna and an orbiting mote.
+
+![The warden at levels 1, 10, 20, 35, 50 and 75](pet/warden-growing.png)
+
+**Themes**: terminal (green), frost, ember and void, in settings. The warden
+matches: ember keeps it smouldering, void gives it a purple cloak.
+
+![The four themes](pet/themes.png)
+
+## Collection and challenges
+
+![Weekly challenges, badge tracks, the collection and the HUD](pet/collection.png)
+
+The pet keeps a collection of everything the gate has seen: open, hidden and
+WEP networks, WPA3, 5 GHz, Bluetooth, the loudest and faintest signals, and
+the funniest network names.
+
+**Badges never run out.** There are 27 badge tracks, and each one keeps
+levelling up with a new goal every time (1, 2, 5, 10, 20, 50... times its
+start), with medals going from bronze through gold to ice, fire, void and
+beyond.
+
+**Three challenges every week**, fresh each Monday, like "find 25 open
+networks" or "catch 10 signal-fish". They give XP, with a bonus for all
+three, and get a little harder while you keep a streak going.
+
+## With HellzGate firmware 0.9.8
+
+![Sightings, gate logs, channel coverage and the HellzGate settings](pet/gate-screens.png)
+
+- **Sightings**: a radar of what the gate is hearing, the newest finds next
+  to it, and a ticker in the pet's speech bubble (and on the HUD) for open
+  networks, WEP relics and funny names. The pet comments on the best ones.
+  **Streamer mode** hides network names on screen.
+- **Gate logs**: the runs saved on the gate. Tap one to copy it to the
+  CYD's SD card over Wi-Fi, no card swapping. Each finished run is copied
+  automatically, and when your home Wi-Fi is in range the pet uploads its
+  haul to WiGLE, WDGWars and Wardrift by itself. Both can be turned off.
+- **Channel coverage**: where the nodes listen on 2.4 and 5 GHz, what they
+  found on each channel, and any long gaps.
+- **HellzGate settings**: recording mode (wardriving, which trims repeats,
+  or full survey, which keeps every sighting), Wi-Fi or Wi-Fi + Bluetooth,
+  auto-start at power-on, the fan, node firmware updates and the gate's
+  version.
+- **Pause**: tap the run button to pause or resume; hold it to stop.
+- Warnings when the gate's card is full or fails, and nodes that need an
+  update.
+
+These are new in FrostBurn 1.1. If something doesn't work with your gate,
+please open an issue.
+
+The menu now has two pages of tiles: swipe, or tap the dots.
+
 ## Firmware
 
 In [`firmware/`](firmware) (and the [latest release](../../releases/latest)),
@@ -51,7 +120,11 @@ first boot, tap the centre of each cross to calibrate the touchscreen.
 
 It needs a HellzGate C5 with its hotspot on (stock `hellzgate` / `hellzgate`).
 Runs, fan and stats work from gate firmware 0.8.1; the Wi-Fi/BLE switch, node
-details and node updates need 0.8.4 or later.
+details and node updates need 0.8.4 or later; sightings, gate logs, channel
+coverage, pause, recording mode and auto-start need 0.9.8.
+
+An SD card in the CYD (FAT32) is needed for uploads and for copying runs off
+the gate.
 
 ## Case
 
