@@ -81,8 +81,10 @@ three, and get a little harder while you keep a streak going.
   CYD's SD card over Wi-Fi, no card swapping. Each finished run is copied
   automatically, and when your home Wi-Fi is in range the pet uploads its
   haul to WiGLE, WDGWars and Wardrift by itself. Both can be turned off.
+  Copies run at about 25 KB a second; the stop button ends one early.
 - **Channel coverage**: where the nodes listen on 2.4 and 5 GHz, what they
-  found on each channel, and any long gaps.
+  found on each channel, and any long gaps. **Save CSV** puts the gate's
+  `channel-stats.csv` on the CYD's card, in `/channels`.
 - **HellzGate settings**: recording mode (wardriving, which trims repeats,
   or full survey, which keeps every sighting), Wi-Fi or Wi-Fi + Bluetooth,
   auto-start at power-on, the fan, node firmware updates and the gate's
