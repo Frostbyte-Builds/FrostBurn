@@ -48,9 +48,13 @@ antenna and an orbiting mote.
 ![The warden at levels 1, 10, 20, 35, 50 and 75](pet/warden-growing.png)
 
 **Themes**: terminal (green), frost, ember and void, in settings. The warden
-matches: ember keeps it smouldering, void gives it a purple cloak.
+matches: ember wears the HellzGate's black and red and keeps it smouldering,
+void gives it a purple cloak.
 
-![The four themes](pet/themes.png)
+![The four themes](pet/themes-ember-red.png)
+
+CYDs come with different screen panels. If colours look washed out or tinted,
+try the other looks in **settings → screen colours**.
 
 ## Collection and challenges
 
@@ -82,6 +86,8 @@ three, and get a little harder while you keep a streak going.
   automatically, and when your home Wi-Fi is in range the pet uploads its
   haul to WiGLE, WDGWars and Wardrift by itself. Both can be turned off.
   Copies run at about 25 KB a second; the stop button ends one early.
+- **Name your runs**: tap START to name the next run, or hold a run in gate
+  logs to rename it. Names are kept on the CYD and used for its copies.
 - **Channel coverage**: where the nodes listen on 2.4 and 5 GHz, what they
   found on each channel, and any long gaps. **Save CSV** puts the gate's
   `channel-stats.csv` on the CYD's card, in `/channels`.
