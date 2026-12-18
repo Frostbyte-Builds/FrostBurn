@@ -102,6 +102,28 @@ three, and get a little harder while you keep a streak going.
 These are new in FrostBurn 1.1. If something doesn't work with your gate,
 please open an issue.
 
+## New in 1.3, with HellzGate 9.9.9 Beta
+
+These need the HellzGate 9.9.9 Beta firmware (Master 0.9.8-upload.5) from the
+HellzGate web flasher. With older gate firmware they stay hidden, and tapping
+a run copies it as before.
+
+- **Gate uploads**: tap a run in gate logs and pick **WDGWars**, **WiGLE**
+  or **Wardrift**, or **send to all** to send it to each in turn. The gate
+  uploads over your home Wi-Fi by itself, with no copying to the CYD first.
+  Save the home Wi-Fi and your keys once on the gate's own page
+  (**Settings → Upload destinations**); the CYD never sees them. The gate
+  leaves its hotspot while it uploads, and the CYD reconnects and shows the
+  result. A run whose result is unknown is never resent from the CYD: check
+  the service's history and resend from the gate's page.
+- **Scan limit**: how many Wi-Fi results the nodes keep per channel scan
+  (96, 128, 192, 256 or all), in the HellzGate settings, while a run is going.
+- **The gate's channel reports**: when a run stops, the gate saves a channel
+  report on its own card. With the gate's card in the CYD, the share page
+  (**settings → Share card over Wi-Fi**) lists them in a table with when each
+  was saved, whether it's the final one or a checkpoint, and the run log it
+  goes with. They download as `HellzGate_Channel_Scan_<date and time>.csv`.
+
 The menu now has two pages of tiles: swipe, or tap the dots.
 
 ## Firmware
@@ -129,7 +151,9 @@ first boot, tap the centre of each cross to calibrate the touchscreen.
 It needs a HellzGate C5 with its hotspot on (stock `hellzgate` / `hellzgate`).
 Runs, fan and stats work from gate firmware 0.8.1; the Wi-Fi/BLE switch, node
 details and node updates need 0.8.4 or later; sightings, gate logs, channel
-coverage, pause, recording mode and auto-start need 0.9.8.
+coverage, pause, recording mode and auto-start need 0.9.8; gate uploads, the
+scan limit and the gate's channel reports need 9.9.9 Beta (Master
+0.9.8-upload.5).
 
 An SD card in the CYD (FAT32) is needed for uploads and for copying runs off
 the gate.
