@@ -33,6 +33,20 @@ It streaks along on the highway, fidgets at red lights and dozes when you
 park. It remembers its records (best run, fastest finds, longest run) and
 chats a little, with no line twice in a row.
 
+**It catches what the gate finds.** During a run, every new device drifts in
+and the warden catches it, in one of eleven ways it switches between every
+8 to 12 minutes (or the plain "!" reaction): zapping it with its antenna and
+eating it, slurping it in, slicing it with its scythe, skewering a stack on
+its antenna, pulling it into the dark of its hood, keeping spirits in a
+lantern, a frost web, a summoning circle, a shadow hand, a crystal ball, or
+little portals. Wi-Fi finds are green, Bluetooth blue and 5 GHz white. On a
+quiet road it takes its time and chews; in a busy town it goes wild.
+
+![Four of the ways it catches: zap and eat, skewer, lantern and portals](pet/warden-catching.gif)
+
+When the gate drops out, it waves its antenna around looking for it, then
+sighs.
+
 **It has a life of its own** when the gate is off: awake by day, asleep at
 night, dreaming of past drives in a thought bubble. The warden fills the time
 with hobbies, from ice fishing for signals to building a snowman, skating,
@@ -101,6 +115,19 @@ three, and get a little harder while you keep a streak going.
 
 These are new in FrostBurn 1.1. If something doesn't work with your gate,
 please open an issue.
+
+## New in 1.4
+
+These work with any HellzGate firmware.
+
+- **The warden catches what the gate finds**: eleven catching animations
+  (see [The pet](#the-pet)), switching every 8 to 12 minutes during a run,
+  with a quiet version and a busy one. The plain "!" reaction is still in
+  the mix.
+- **A search and a sigh** when the gate disconnects.
+- **Channel reports match the right run log**: on the share page, the
+  gate's channel reports are now matched to their run log by run number, so
+  a run whose log has a custom name still lines up.
 
 ## New in 1.3, with HellzGate 9.9.9 Beta
 
