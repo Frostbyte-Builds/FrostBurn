@@ -34,15 +34,19 @@ park. It remembers its records (best run, fastest finds, longest run) and
 chats a little, with no line twice in a row.
 
 **It catches what the gate finds.** During a run, every new device drifts in
-and the warden catches it, in one of eleven ways it switches between every
+and the warden catches it, in one of fifteen ways it switches between every
 8 to 12 minutes (or the plain "!" reaction): zapping it with its antenna and
 eating it, slurping it in, slicing it with its scythe, skewering a stack on
 its antenna, pulling it into the dark of its hood, keeping spirits in a
-lantern, a frost web, a summoning circle, a shadow hand, a crystal ball, or
-little portals. Wi-Fi finds are green, Bluetooth blue and 5 GHz white. On a
+lantern, a frost web, a summoning circle, a shadow hand, a crystal ball,
+little portals, a bubbling cauldron, icicles on its antenna (moths round a
+flame when it's on fire), a spellbook of runes, or an hourglass that shatters
+when it's full. Wi-Fi finds are green, Bluetooth blue and 5 GHz white. On a
 quiet road it takes its time and chews; in a busy town it goes wild.
 
 ![Four of the ways it catches: zap and eat, skewer, lantern and portals](pet/warden-catching.gif)
+
+![Cauldron, icicles, spellbook and hourglass](pet/warden-catching-more.gif)
 
 When the gate drops out, it waves its antenna around looking for it, then
 sighs.
@@ -115,6 +119,21 @@ three, and get a little harder while you keep a streak going.
 
 These are new in FrostBurn 1.1. If something doesn't work with your gate,
 please open an issue.
+
+## New in 1.5
+
+Four more ways for the warden to catch what the gate finds, for fifteen in
+all. These work with any HellzGate firmware.
+
+- **Cauldron**: finds splash into a bubbling pot at its feet; it stirs and
+  takes a sip. It boils over in busy areas.
+- **Icicles and moths**: while it's icy, finds freeze onto its antenna as
+  icicles, and it snaps them off and crunches them. On fire, they circle a
+  flame on the antenna tip like moths.
+- **Spellbook**: each find becomes a random rune on the page. When six are
+  written, the book snaps shut.
+- **Hourglass**: finds run down as sand. When it's full, the glass shatters
+  and the warden eats the sand.
 
 ## New in 1.4
 
