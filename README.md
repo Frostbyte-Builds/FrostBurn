@@ -112,13 +112,52 @@ three, and get a little harder while you keep a streak going.
 - **HellzGate settings**: recording mode (wardriving, which trims repeats,
   or full survey, which keeps every sighting), Wi-Fi or Wi-Fi + Bluetooth,
   auto-start at power-on, the fan, node firmware updates and the gate's
-  version.
+  version (with 1.0, the gate's hotspot name and password too).
 - **Pause**: tap the run button to pause or resume; hold it to stop.
 - Warnings when the gate's card is full or fails, and nodes that need an
   update.
 
 These are new in FrostBurn 1.1. If something doesn't work with your gate,
 please open an issue.
+
+## New in 1.6, with HellzGate 1.0
+
+These need HellzGate firmware 1.0. With older gate firmware they stay hidden.
+
+- **Hotspot name and password**: change the gate's hotspot in
+  **menu → hellzgate → hotspot name / password** while the gate is linked.
+  The CYD saves it on the gate too and follows it when you power-cycle the
+  gate, and goes back to the old one if the change never happens. If the gate
+  was renamed elsewhere, type the name there with the gate unlinked to change
+  only what the CYD looks for (blank name = the default).
+- **Node names and scan bands**: in **menu → nodes**, tap a node, then
+  **name & band** to name it ("roof", "front left") or set it to auto,
+  2.4 GHz or 5 GHz. Saved on the gate, between runs, with the node up.
+- **Keep the nodes on**: after stop, the gate may keep the run open while it
+  saves what the nodes still hold. The CYD shows **SAVING** until it says
+  **all saved: safe to power off**. If the gate won't close the run, it says
+  why (a node missing, or the card) so you can fix it and stop again.
+- **Report not saved**: if the gate can't save a run's report on its card,
+  the pet, panel and HUD warn you and, with auto-copy logs on, the CYD copies
+  that run's log to its own card straight away, then says when it's safe.
+- **Nodes with older firmware**: nodes behind the gate's firmware are marked
+  **old firmware**, and **update N nodes** opens the node update. The pet
+  mentions it once, between runs.
+
+These work with any HellzGate firmware:
+
+- **Not recording alarm**: after about 20 s of driving over 10 mph with the
+  gate linked and no run going, a full-screen reminder comes up. Hold to start
+  a run, or tap **not now** to keep it quiet until the car has been still for
+  5 minutes. It needs a GPS fix.
+- **HUD finds-a-minute gauge**: the line under the counts fills outwards from
+  a boxed number, icy to burning, full at 200 a minute.
+- **HUD ice to fire**: frost in the corners when it's quiet; flames, embers
+  and a glowing graph when it's busy. The border keeps showing health, and
+  any warning switches the effect off.
+- **Fewer uploads**: with **safe + thin** log cleaning, several cleaned parts
+  go up together, so a big drive takes far fewer uploads. Progress from older
+  versions carries on.
 
 ## New in 1.5
 
@@ -199,7 +238,8 @@ Runs, fan and stats work from gate firmware 0.8.1; the Wi-Fi/BLE switch, node
 details and node updates need 0.8.4 or later; sightings, gate logs, channel
 coverage, pause, recording mode and auto-start need 0.9.8; gate uploads, the
 scan limit and the gate's channel reports need 9.9.9 Beta (Master
-0.9.8-upload.5).
+0.9.8-upload.5); the hotspot setting, node names and bands, the saving and
+report warnings and the older-firmware note need 1.0.
 
 An SD card in the CYD (FAT32) is needed for uploads and for copying runs off
 the gate.
