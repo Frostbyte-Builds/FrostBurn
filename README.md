@@ -103,7 +103,8 @@ three, and get a little harder while you keep a streak going.
   CYD's SD card over Wi-Fi, no card swapping. Each finished run is copied
   automatically, and when your home Wi-Fi is in range the pet uploads its
   haul to WiGLE, WDGWars and Wardrift by itself. Both can be turned off.
-  Copies run at about 25 KB a second; the stop button ends one early.
+  Copies run at up to about 40 KB a second, depending on the gate's firmware;
+  the stop button ends one early.
 - **Name your runs**: tap START to name the next run, or hold a run in gate
   logs to rename it. Names are kept on the CYD and used for its copies.
 - **Channel coverage**: where the nodes listen on 2.4 and 5 GHz, what they
@@ -119,6 +120,41 @@ three, and get a little harder while you keep a streak going.
 
 These are new in FrostBurn 1.1. If something doesn't work with your gate,
 please open an issue.
+
+## New in 1.7
+
+With HellzGate firmware 1.0 from 2026-12-27 or later, on the gate and the
+nodes. With older firmware these stay hidden.
+
+- **Node temperatures**: each node's chip temperature on its tile and page,
+  amber from 60 °C and red from 75 °C. The pet gives a heads-up from 75 °C and
+  a red alarm from 85 °C, on the HUD too. °C or °F in
+  **menu → settings → temperature**.
+- **Automatic fan**, off until you turn it on: the fan comes on when a node
+  reaches 60, 65, 70 or 75 °C, and goes off once they're all 8 °C cooler.
+  **Hold** the fan button on the pet screen to switch automatic on or off;
+  **tap** it to switch the fan by hand. Pick the temperature in
+  **menu → hellzgate → automatic fan**.
+
+With any HellzGate firmware that has the feature:
+
+- **Copy progress**: copying a run from the gate shows a bar, the percentage,
+  the speed and about how long is left.
+- **Share page in pages of 50**: logs are listed newest first, with nothing
+  left out. Channel reports have their own page, linked at the top.
+- **Fixed: the newest logs could go missing.** With over 64 logs on the card,
+  the newest weren't listed or uploaded, and over 80 channel reports hid the
+  newest too. Uploads now work from the newest 64 logs.
+- **Fixed: downloads from the share page could stall** when the CYD ran short
+  of memory.
+- **Fixed**: node numbers and names, and the note about nodes that need an
+  update.
+
+**Good to know:** HellzGate builds from 2026-12-27 on save a wardriving run's
+channel report only when the run is started with that option. FrostBurn doesn't
+ask for it yet, so runs started from the CYD won't have one on the gate's card.
+Full survey runs still do, or use **Save CSV** on the channels page before you
+stop.
 
 ## New in 1.6, with HellzGate 1.0
 
@@ -239,7 +275,8 @@ details and node updates need 0.8.4 or later; sightings, gate logs, channel
 coverage, pause, recording mode and auto-start need 0.9.8; gate uploads, the
 scan limit and the gate's channel reports need 9.9.9 Beta (Master
 0.9.8-upload.5); the hotspot setting, node names and bands, the saving and
-report warnings and the older-firmware note need 1.0.
+report warnings and the older-firmware note need 1.0; node temperatures and the
+automatic fan need the 1.0 build from 2026-12-27 or later.
 
 An SD card in the CYD (FAT32) is needed for uploads and for copying runs off
 the gate.
